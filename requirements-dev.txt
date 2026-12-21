@@ -7,7 +7,7 @@ pytest-asyncio==1.5.0
 black==26.12.0
 flake8==7.5.0
 mypy==2.5.0
-types-PyYAML==6.0.12.20261206
+types-PyYAML==6.0.12.20261217
 
 # Additional development tools
 isort==9.0.2
